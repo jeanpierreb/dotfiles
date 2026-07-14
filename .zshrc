@@ -20,6 +20,9 @@ export PATH="$PATH:/Applications/Docker.app/Contents/Resources/bin"
 # pyenv (Python)
 eval "$(pyenv init --path)"
 
+# -- AWS CLI config
+export AWS_PAGER="" #Disables the less cli pager 
+
 # ─── oh-my-zsh ────────────────────────────────────────────────
 export ZSH=$HOME/.oh-my-zsh
 ZSH_THEME="robbyrussell"
