@@ -2,6 +2,7 @@
 # Easier navigation: .., ..., ...., ....., ~ and -
 alias hosts="sudo vim /etc/hosts"
 alias showpath='echo -e ${PATH//:/\\n}'
+alias audiblez=~/audiblez-env/bin/audiblez
 
 # Shortcuts
 alias d="cd ~/Documents"
